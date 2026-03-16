@@ -1,5 +1,111 @@
-# 💫 About Me:
-# Hi 👋 I'm a Software Engineer<br><br>Software Engineer at **HCLTech** with a strong interest in backend and full-stack development.<br>I started my journey as an intern and transitioned to a full-time role where I work on real-world software development projects.<br><br>Currently pursuing a **Bachelor of Computer Applications (BCA)** from **Amity University (Expected Graduation: 2027)**.<br><br>I enjoy building scalable applications, learning new technologies, and solving complex engineering problems.<br><br>---<br><br>## 🚀 Tech Stack<br><br>### Languages<br><br>Java<br>Python<br>C<br>JavaScript<br><br>### Backend<br><br>Spring Boot<br>Spring Framework<br><br>### Frontend<br><br>HTML<br>CSS<br>JavaScript<br>Angular<br>React<br><br>### Databases<br><br>SQL<br>PostgreSQL<br>Oracle<br><br>### Tools & Technologies<br><br>Docker<br>Postman<br>Git<br>REST APIs<br><br>### Currently Learning<br><br>Artificial Intelligence (AI)<br>Machine Learning (ML)<br><br>---<br><br>## 🎯 Interests<br><br>Software Development<br>Backend Engineering<br>Full Stack Development<br>AI & Machine Learning<br><br>---<br><br>
+# 👋 Hi, I'm Ayush Shukla
+
+### 💻 Full-Stack Software Engineer
+
+🚀 Building scalable applications using **Java, Spring Boot, and modern web technologies**
+
+---
+
+## 🚀 About Me
+
+I am a **Software Engineer at HCLTech** who started my journey as an intern and transitioned into a full-time role within a year.
+
+Currently pursuing **Bachelor of Computer Applications (BCA)** from **Amity University (Expected Graduation: 2027)** while gaining hands-on experience in real-world software development.
+
+I enjoy building **scalable backend systems, REST APIs, and full-stack applications** while continuously learning new technologies.
+
+---
+
+# 🧠 Current Focus
+
+| Area                   | What I'm Working On                                           |
+| ---------------------- | ------------------------------------------------------------- |
+| Backend Development    | Java, Spring Boot                                             |
+| Full Stack Development | React, Angular                                                |
+| DevOps                 | Docker, API testing                                           |
+| AI/ML                  | Currently learning Artificial Intelligence & Machine Learning |
+
+---
+
+# 🛠️ Tech Stack
+
+## 💻 Programming Languages
+
+| Language   | Experience               |
+| ---------- | ------------------------ |
+| Java       | Backend Development      |
+| Python     | Scripting & ML basics    |
+| C          | Programming Fundamentals |
+| JavaScript | Frontend Development     |
+
+---
+
+## ⚙️ Backend Technologies
+
+| Technology       | Usage                |
+| ---------------- | -------------------- |
+| Spring Boot      | REST API Development |
+| Spring Framework | Backend Architecture |
+| REST APIs        | Microservices & APIs |
+
+---
+
+## 🎨 Frontend Technologies
+
+| Technology | Usage              |
+| ---------- | ------------------ |
+| HTML       | Web Structure      |
+| CSS        | Styling            |
+| JavaScript | Frontend Logic     |
+| Angular    | Frontend Framework |
+| React      | UI Development     |
+
+---
+
+## 🗄️ Databases
+
+| Database   | Type                    |
+| ---------- | ----------------------- |
+| PostgreSQL | Relational Database     |
+| Oracle     | Enterprise Database     |
+| SQL        | Database Query Language |
+
+---
+
+## 🧰 Tools & Technologies
+
+| Tool    | Purpose            |
+| ------- | ------------------ |
+| Docker  | Containerization   |
+| Postman | API Testing        |
+| Git     | Version Control    |
+| GitHub  | Code Collaboration |
+
+---
+
+# 🌱 Currently Learning
+
+| Technology              | Focus Area            |
+| ----------------------- | --------------------- |
+| Artificial Intelligence | AI Fundamentals       |
+| Machine Learning        | Model building basics |
+| System Design           | Scalable architecture |
+
+---
+
+# 📊 Development Philosophy
+
+💡 I focus on writing **clean, scalable, and maintainable code** while continuously learning new technologies and solving real-world problems.
+
+---
+
+# 📫 Connect With Me
+
+| Platform | Link                       |
+| -------- | -------------------------  |
+| Email    | ayush.shukla.26@outlook.com|
+
+---
 
 
 ## 🌐 Socials:
